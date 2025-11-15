@@ -1,0 +1,31 @@
+===========================================
+COMANDOS PARA CONECTAR AO GITHUB
+===========================================
+
+SUBSTITUA "SEU_USUARIO" pelo seu nome de usuário do GitHub!
+
+1. Conectar ao repositório remoto:
+   git remote add origin https://github.com/SEU_USUARIO/CalcIMC.git
+
+2. Verificar se foi adicionado:
+   git remote -v
+
+3. Enviar para o GitHub:
+   git push -u origin main
+
+===========================================
+SE DER ERRO DE AUTENTICAÇÃO:
+===========================================
+
+Você precisará criar um Personal Access Token:
+
+1. GitHub → Settings → Developer settings
+2. Personal access tokens → Tokens (classic)
+3. Generate new token (classic)
+4. Dê um nome e marque o escopo "repo"
+5. Generate token
+6. COPIE O TOKEN (você só verá uma vez!)
+7. Use o token como senha quando solicitado
+
+===========================================
+

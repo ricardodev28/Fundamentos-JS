@@ -1,0 +1,51 @@
+===========================================
+COMANDOS RÁPIDOS PARA SUBIR PARA O GITHUB
+===========================================
+
+1. CONFIGURAR GIT (Primeira vez apenas)
+   git config --global user.name "Seu Nome"
+   git config --global user.email "seu.email@exemplo.com"
+
+2. NAVEGAR ATÉ A PASTA
+   
+   Para Git Bash (MINGW64):
+   cd CalcIMC
+   
+   OU se estiver em outra pasta:
+   cd ~/Documents/Cursor_Projetos/CalcIMC
+   
+   Para Windows PowerShell/CMD:
+   cd C:\Users\Ricardo\Documents\Cursor_Projetos\CalcIMC
+
+3. INICIALIZAR REPOSITÓRIO
+   git init
+
+4. ADICIONAR ARQUIVOS
+   git add .
+
+5. FAZER COMMIT
+   git commit -m "Primeiro commit: Calculadora de IMC"
+
+6. CRIAR REPOSITÓRIO NO GITHUB
+   - Acesse: https://github.com
+   - Clique em "+" → "New repository"
+   - Nome: CalcIMC
+   - Clique em "Create repository"
+
+7. CONECTAR E ENVIAR
+   git remote add origin https://github.com/SEU_USUARIO/CalcIMC.git
+   git branch -M main
+   git push -u origin main
+
+   ⚠️ SUBSTITUA "SEU_USUARIO" pelo seu nome de usuário do GitHub!
+
+===========================================
+COMANDOS PARA ATUALIZAÇÕES FUTURAS
+===========================================
+
+git add .
+git commit -m "Descrição das mudanças"
+git push
+
+===========================================
+

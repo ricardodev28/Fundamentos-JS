@@ -1,0 +1,44 @@
+# Arquivos que o Git deve ignorar
+# (não serão enviados para o GitHub)
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de editores/IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos temporários
+*.tmp
+*.log
+*.cache
+
+# Node.js (se você usar no futuro)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Arquivos de backup
+*.bak
+*.backup
+*~
+
+# Arquivos de ambiente (nunca commitar senhas/tokens)
+.env
+.env.local
+.env.*.local
+
+# Arquivos compilados
+*.class
+*.exe
+*.dll
+*.so
+*.dylib
+
